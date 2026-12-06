@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.nav,
+.my-links,
+.my-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
+
+.nav{
+    justify-content: space-between;
+    padding: 15px 40px;
+    border:  2px solid #2E9B4F;
+    border-radius: 20px;
+    width: 80%;
+    margin:15px auto;
+
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+.links :hover {
+    color: #0a7a5c;
+}
+
+.links a{
+    text-decoration: none;
+    color: #2E9B4F;
+    font-weight: bold;
+     font-family: "Roboto", sans-serif;
+      margin: 10px;
+}
+.links :hover{
+ color: #7da4d4;
+}
+.my-right input {
+    background: #f2f2f2;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 30px;
+    outline: none;
+}
+
+.my-right button {
+    background: #0a7a5c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+/*--------------------HERO SECTION--------------------*/
+.hero-text h1 {
+    font-size: 60px;
+    color: #0F2A4A ;
+    margin-bottom: 20px;
+    font-family: "Roboto", sans-serif;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+.hero-text{
+    width: 40%;
+    margin: 0 auto;
+}
+.hero-text h2{
+   font-size: 30px;
+   font-family: "Roboto", sans-serif;
+}
+.hero-text span{
+ color: #0a7a5c;
+}
+.hero-image{
+     
+     margin: 0 auto;
+     margin-right: 50px;
+}
+.hero-text p {
+    font-size: 20px;
+    color: #2E9B4F;
+    font-family: "Roboto", sans-serif;
+    line-height: 1.5;
+}
+.startb{
+    background: #0a7a5c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    width: 30%;
+    font-size: 19px;
+    cursor: pointer;
+}
+.hero-text span {
+    font-family: "Instrument Serif", serif;
+}
+
+.hero-image img {
+    width: 500px;
+    height: auto;
+}
+
+/*-------------Search bar---------*/
+
+.input {
+    display: flex;
+    align-items: center;
+    width: 400px;
+    margin: 20px auto;
+    padding: 15px 20px;
+    border-radius: 50px;
+    background: #e6e9f0;
+    box-shadow: 5px 5px 10px #c5c8ce,
+                -5px -5px 10px white;
+}
+
+.input input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 18px;
+}
+
+.input{
+    color: #1D5FA8 ;
+    font-size: 22px;
+}
+/*------------------CARDS---------*/
+
+.services {
+    padding: 20px;
+}
+
+.service-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.service-heading h3 {
+    color: #0F2A4A;
+}
+
+.service-heading select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.service-cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card {
+    width: 33.33%;
+    padding: 10px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    background-color: #F3F8F4 ;
+    margin:10px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.card h4 {
+    font-size: 18px;
+    color: #0F2A4A;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+.card p span {
+    color: gray;
+}
+
+.card h5 {
+    color: #1D5FA8;
+    font-size: 15px;
+}
+
+.card button {
+    background: #1E7A3E;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+/*-----------form--------*/
+
+.appointment {
+    background: #F3F8F4;
+    color: #1D5FA8 ;
+    width: 60%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+}
+
+.appointment h1,
+.appointment p {
+    text-align: center;
+}
+
+.appointment label {
+    display: block;
+    margin: 20px 0 10px;
+}
+
+.appointment input {
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+    background: white;
+    color: #1D5FA8;
+}
+
+.appointment input::placeholder {
+    color: white;
+}
+
+.appointment button {
+    width: 100%;
+    padding: 15px;
+    background: #1E7A3E ;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+}
+
+
+

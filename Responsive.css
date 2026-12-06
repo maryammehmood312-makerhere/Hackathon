@@ -1,0 +1,105 @@
+
+@media (max-width: 768px) {
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        width: 90%;
+        padding: 15px;
+    }
+
+    .links {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .my-right {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+}
+/*-----------here section*/
+
+@media (max-width: 768px) {
+    .navbar, .hero, .search {
+        flex-wrap: wrap;
+        justify-content: center;
+        height: auto;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .search {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .my-links, .my-right {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .startb {
+        width: auto;
+        font-size: 15px;
+        padding: 8px 18px;
+    }
+}
+/*--------------serach bar--------*/
+
+@media (max-width: 768px) {
+    .input {
+        width: 85%;
+        box-sizing: border-box;
+        padding: 12px 15px;
+        font-size: 18px;
+    }
+
+    .input input {
+        font-size: 15px;
+        min-width: 0;
+    }
+}
+
+/*------------cards-----*/
+
+@media (max-width: 768px) {
+    .service-cards {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .service-heading {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+/*---------form--*/
+@media (max-width: 768px) {
+    .appointment {
+        width: 90%;
+        box-sizing: border-box;
+        padding: 20px;
+    }
